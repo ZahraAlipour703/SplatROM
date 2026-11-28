@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "frames": [
+    {
+      "adapter_frame_index": 25,
+      "source_frame_index": 157,
+      "sample_id": "ISH822/aria_inspecting_3ab0:000157",
+      "time_4c4d": 0.8417508417508418,
+      "cloud_points": 378,
+      "camera_results": {
+        "rig0": {
+          "cloud_points_total_for_frame": 378,
+          "cloud_points_supported_by_this_view": 35,
+          "supported_points_in_front": 35,
+          "supported_points_inside_image": 35,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig0\\000157.jpg"
+        },
+        "rig1": {
+          "cloud_points_total_for_frame": 378,
+          "cloud_points_supported_by_this_view": 276,
+          "supported_points_in_front": 276,
+          "supported_points_inside_image": 276,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig1\\000157.jpg"
+        },
+        "rig2": {
+          "cloud_points_total_for_frame": 378,
+          "cloud_points_supported_by_this_view": 328,
+          "supported_points_in_front": 328,
+          "supported_points_inside_image": 328,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig2\\000157.jpg"
+        },
+        "rig3": {
+          "cloud_points_total_for_frame": 378,
+          "cloud_points_supported_by_this_view": 193,
+          "supported_points_in_front": 193,
+          "supported_points_inside_image": 193,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1024,
+          "image_height": 1280,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig3\\000157.jpg"
+        }
+      },
+      "montage": "D:\\zra\\PROJECTS\\Github\\4C4D\\data\\SplatROM\\ISH822_aria_inspecting_3ab0\\diagnostics\\cloud_annotation_overlays_v1\\overlay_adapter_025_source_0157.png"
+    },
+    {
+      "adapter_frame_index": 222,
+      "source_frame_index": 1339,
+      "sample_id": "ISH822/aria_inspecting_3ab0:001339",
+      "time_4c4d": 7.474747474747475,
+      "cloud_points": 384,
+      "camera_results": {
+        "rig0": {
+          "cloud_points_total_for_frame": 384,
+          "cloud_points_supported_by_this_view": 29,
+          "supported_points_in_front": 29,
+          "supported_points_inside_image": 29,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig0\\001339.jpg"
+        },
+        "rig1": {
+          "cloud_points_total_for_frame": 384,
+          "cloud_points_supported_by_this_view": 301,
+          "supported_points_in_front": 301,
+          "supported_points_inside_image": 301,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig1\\001339.jpg"
+        },
+        "rig2": {
+          "cloud_points_total_for_frame": 384,
+          "cloud_points_supported_by_this_view": 346,
+          "supported_points_in_front": 346,
+          "supported_points_inside_image": 346,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1280,
+          "image_height": 1024,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig2\\001339.jpg"
+        },
+        "rig3": {
+          "cloud_points_total_for_frame": 384,
+          "cloud_points_supported_by_this_view": 196,
+          "supported_points_in_front": 196,
+          "supported_points_inside_image": 196,
+          "supported_points_outside_image_or_behind": 0,
+          "mesh_vertices_in_front": 5337,
+          "mesh_vertices_inside_image": 5337,
+          "mesh_triangles_drawn": 2067,
+          "left_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "right_hand": {
+            "joints_in_front": 21,
+            "joints_inside_image": 21
+          },
+          "image_width": 1024,
+          "image_height": 1280,
+          "image_path": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\images\\rig3\\001339.jpg"
+        }
+      },
+      "montage": "D:\\zra\\PROJECTS\\Github\\4C4D\\data\\SplatROM\\ISH822_aria_inspecting_3ab0\\diagnostics\\cloud_annotation_overlays_v1\\overlay_adapter_222_source_1339.png"
+    }
+  ],
+  "coordinate_convention": "PLY meters converted to SHOW3D rig-world millimeters; camera T_camera_from_world and K from package cameras.json",
+  "point_projection_note": "Only points whose camera_names include the current camera are shown in that camera view. These are 3D projections, not stored original 2D keypoint coordinates.",
+  "visual_interpretation_note": "This checks projected spatial alignment visually; it is not an independent accuracy metric and does not test occlusion."
+}
