@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "scope": "Cross-view consistency of per-camera projected left-hand, right-hand, and object ROI masks at SIFT observations; this is annotation-derived 2D mask agreement, not independent semantic ground truth.",
+  "input_tracks_csv": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_multiview_semantic_v1\\roi_multiview_tracks.csv",
+  "track_count": 2777,
+  "frame_count": 297,
+  "classification_definitions": {
+    "strict_single_class_consensus": "Every camera observation belongs to exactly one same ROI region.",
+    "shared_region_nonexclusive": "All camera observations share at least one ROI region, but at least one observation is overlapping/ambiguous.",
+    "cross_region_conflict": "No ROI region is shared by all observations in the track."
+  },
+  "track_classification_counts": {
+    "strict_single_class_consensus": 831,
+    "shared_region_nonexclusive": 1718,
+    "cross_region_conflict": 228
+  },
+  "track_classification_fractions": {
+    "strict_single_class_consensus": 0.299243788260713,
+    "shared_region_nonexclusive": 0.6186532229024126,
+    "cross_region_conflict": 0.08210298883687432
+  },
+  "by_view_support": {
+    "2": {
+      "track_count": 2617,
+      "classification_counts": {
+        "strict_single_class_consensus": 758,
+        "shared_region_nonexclusive": 1631,
+        "cross_region_conflict": 228
+      },
+      "strict_consensus_fraction": 0.2896446312571647,
+      "conflict_fraction": 0.08712265953381734
+    },
+    "3": {
+      "track_count": 154,
+      "classification_counts": {
+        "strict_single_class_consensus": 73,
+        "shared_region_nonexclusive": 81,
+        "cross_region_conflict": 0
+      },
+      "strict_consensus_fraction": 0.474025974025974,
+      "conflict_fraction": 0.0
+    },
+    "4": {
+      "track_count": 6,
+      "classification_counts": {
+        "strict_single_class_consensus": 0,
+        "shared_region_nonexclusive": 6,
+        "cross_region_conflict": 0
+      },
+      "strict_consensus_fraction": 0.0,
+      "conflict_fraction": 0.0
+    }
+  },
+  "per_observation_mask_membership": {
+    "overlapping_regions": 2884,
+    "single_region": 2836
+  },
+  "camera_pair_consistency": {
+    "rig0-rig1": {
+      "observation_pairs": 292,
+      "region_compatible_pairs": 274,
+      "cross_region_conflict_pairs": 18,
+      "compatibility_fraction": 0.9383561643835616,
+      "shared_region_memberships": {
+        "shared_left_hand": 57,
+        "shared_right_hand": 121,
+        "shared_object": 184
+      }
+    },
+    "rig0-rig2": {
+      "observation_pairs": 365,
+      "region_compatible_pairs": 312,
+      "cross_region_conflict_pairs": 53,
+      "compatibility_fraction": 0.8547945205479452,
+      "shared_region_memberships": {
+        "shared_object": 222,
+        "shared_left_hand": 79,
+        "shared_right_hand": 115
+      }
+    },
+    "rig0-rig3": {
+      "observation_pairs": 194,
+      "region_compatible_pairs": 158,
+      "cross_region_conflict_pairs": 36,
+      "compatibility_fraction": 0.8144329896907216,
+      "shared_region_memberships": {
+        "shared_left_hand": 44,
+        "shared_right_hand": 75,
+        "shared_object": 101
+      }
+    },
+    "rig1-rig2": {
+      "observation_pairs": 1013,
+      "region_compatible_pairs": 984,
+      "cross_region_conflict_pairs": 29,
+      "compatibility_fraction": 0.9713721618953604,
+      "shared_region_memberships": {
+        "shared_object": 806,
+        "shared_right_hand": 476,
+        "shared_left_hand": 108
+      }
+    },
+    "rig1-rig3": {
+      "observation_pairs": 463,
+      "region_compatible_pairs": 429,
+      "cross_region_conflict_pairs": 34,
+      "compatibility_fraction": 0.9265658747300216,
+      "shared_region_memberships": {
+        "shared_object": 288,
+        "shared_right_hand": 171,
+        "shared_left_hand": 161
+      }
+    },
+    "rig2-rig3": {
+      "observation_pairs": 788,
+      "region_compatible_pairs": 730,
+      "cross_region_conflict_pairs": 58,
+      "compatibility_fraction": 0.9263959390862944,
+      "shared_region_memberships": {
+        "shared_object": 395,
+        "shared_right_hand": 322,
+        "shared_left_hand": 294
+      }
+    }
+  },
+  "warnings": [
+    "The builder selects keypoints from the union of projected hand and object masks; it does not apply semantic class gating during matching.",
+    "Projected mask membership is derived from the existing hand skeleton and object mesh annotations; it is not an independent image-space segmentation label.",
+    "A shared mask label means only that the observed keypoints lie in a common projected ROI region; it does not prove they are the same physical surface or semantic feature."
+  ],
+  "outputs": {
+    "track_csv": "roi_semantic_consensus_tracks.csv",
+    "frame_summary_csv": "roi_semantic_consensus_frame_summary.csv"
+  }
+}
