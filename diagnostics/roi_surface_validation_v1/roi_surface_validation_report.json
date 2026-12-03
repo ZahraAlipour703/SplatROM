@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "scope": "Exact point-to-triangle surface distance audit for the ROI-guided cloud; annotation proximity is diagnostic, not independent ground truth",
+  "scene": "ISH822/aria_inspecting_3ab0",
+  "inputs": {
+    "tracks_csv": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_multiview_cloud_v1\\roi_multiview_tracks.csv",
+    "mesh_npz": "D:\\zra\\PROJECTS\\Github\\SplatROM\\data\\processed\\splatrom_v1\\geometry\\object_mesh.npz",
+    "coordinate_frame": "SHOW3D back-mounted rig-world",
+    "units": "millimeters"
+  },
+  "mesh": {
+    "vertices": 5337,
+    "faces_total": 8266,
+    "nondegenerate_faces_used": 8253,
+    "degenerate_faces_excluded": 13
+  },
+  "totals": {
+    "track_count": 2777,
+    "frame_count": 297,
+    "view_support_counts": {
+      "2": 2617,
+      "3": 154,
+      "4": 6
+    },
+    "view_support_fractions": {
+      "2": 0.9423838674828953,
+      "3": 0.05545552754771336,
+      "4": 0.0021606049693914295
+    },
+    "object_nearest_vertex_distance_mm": {
+      "count": 2777,
+      "mean_mm": 67.60998762259058,
+      "median_mm": 20.83304479645405,
+      "p90_mm": 136.09346173893954,
+      "p95_mm": 274.74637961042714,
+      "max_mm": 2092.2625681834215,
+      "fraction_within_threshold_mm": {
+        "5": 0.1389989196975153,
+        "10": 0.29492257832193014,
+        "20": 0.49225783219301406,
+        "50": 0.6798703637018365,
+        "100": 0.8152682751170328
+      }
+    },
+    "object_nearest_triangle_surface_distance_mm": {
+      "count": 2777,
+      "mean_mm": 67.16240373114064,
+      "median_mm": 20.31325419001499,
+      "p90_mm": 136.08457404340865,
+      "p95_mm": 274.58576242244754,
+      "max_mm": 2092.2625681834215,
+      "fraction_within_threshold_mm": {
+        "5": 0.16384587684551674,
+        "10": 0.3096867122794382,
+        "20": 0.49801944544472454,
+        "50": 0.6813107670147641,
+        "100": 0.8152682751170328
+      }
+    },
+    "left_hand_skeleton_distance_mm": {
+      "count": 2777,
+      "mean_mm": 135.30702747849125,
+      "median_mm": 122.73571733003187,
+      "p90_mm": 220.50925083906952,
+      "p95_mm": 375.92664492387667,
+      "max_mm": 2105.3112391108552,
+      "fraction_within_threshold_mm": {
+        "5": 0.008642419877565718,
+        "10": 0.05473532589124955,
+        "20": 0.14872164205977673,
+        "50": 0.23154483255311487,
+        "100": 0.3781058696435002
+      }
+    },
+    "right_hand_skeleton_distance_mm": {
+      "count": 2777,
+      "mean_mm": 107.6882542309172,
+      "median_mm": 74.17343398136654,
+      "p90_mm": 205.1744388111905,
+      "p95_mm": 279.3348372618682,
+      "max_mm": 2152.4073185709963,
+      "fraction_within_threshold_mm": {
+        "5": 0.02124594886568239,
+        "10": 0.08606409794742528,
+        "20": 0.20021606049693913,
+        "50": 0.3741447605329492,
+        "100": 0.5880446525027008
+      }
+    },
+    "vertex_distance_minus_surface_distance_mm": {
+      "count": 2777,
+      "mean_mm": 0.4475838914499394,
+      "median_mm": 0.03792210523545503,
+      "p90_mm": 1.3900815656446586,
+      "p95_mm": 2.4549925018497065,
+      "max_mm": 13.6676560292775,
+      "fraction_within_threshold_mm": {
+        "5": 0.9859560676989557,
+        "10": 0.9989196975153043,
+        "20": 1.0,
+        "50": 1.0,
+        "100": 1.0
+      }
+    }
+  },
+  "nearest_region_by_exact_surface_or_skeleton_distance": {
+    "counts": {
+      "object_surface": 1449,
+      "right_hand": 756,
+      "left_hand": 572
+    },
+    "distance_summaries": {
+      "left_hand": {
+        "count": 572,
+        "distance_summary_mm": {
+          "count": 572,
+          "mean_mm": 28.45820556974239,
+          "median_mm": 15.355762800589746,
+          "p90_mm": 65.53831539041782,
+          "p95_mm": 102.29156400555073,
+          "max_mm": 515.206012467162,
+          "fraction_within_threshold_mm": {
+            "5": 0.03671328671328671,
+            "10": 0.23776223776223776,
+            "20": 0.6311188811188811,
+            "50": 0.8758741258741258,
+            "100": 0.9423076923076923
+          }
+        }
+      },
+      "right_hand": {
+        "count": 756,
+        "distance_summary_mm": {
+          "count": 756,
+          "mean_mm": 88.28109314630943,
+          "median_mm": 22.143245390225708,
+          "p90_mm": 263.53731549180696,
+          "p95_mm": 448.9392545696044,
+          "max_mm": 1498.9217017111057,
+          "fraction_within_threshold_mm": {
+            "5": 0.07539682539682539,
+            "10": 0.25396825396825395,
+            "20": 0.4828042328042328,
+            "50": 0.6970899470899471,
+            "100": 0.8068783068783069
+          }
+        }
+      },
+      "object_surface": {
+        "count": 1449,
+        "distance_summary_mm": {
+          "count": 1449,
+          "mean_mm": 42.068029279189105,
+          "median_mm": 8.384050380790312,
+          "p90_mm": 85.2096610566613,
+          "p95_mm": 190.6744276886836,
+          "max_mm": 2092.2625681834215,
+          "fraction_within_threshold_mm": {
+            "5": 0.3119392684610076,
+            "10": 0.5617667356797792,
+            "20": 0.7529330572808833,
+            "50": 0.8592132505175983,
+            "100": 0.911663216011042
+          }
+        }
+      }
+    },
+    "old_vertex_based_to_new_surface_based_transitions": {
+      "object_vertex -> object_surface": 1419,
+      "right_hand -> right_hand": 756,
+      "left_hand -> left_hand": 572,
+      "left_hand -> object_surface": 9,
+      "right_hand -> object_surface": 21
+    },
+    "previous_nearest_annotation_region_counts": {
+      "object_vertex": 1419,
+      "right_hand": 777,
+      "left_hand": 581
+    }
+  },
+  "per_frame": {
+    "track_count_min": 1,
+    "track_count_median": 9.0,
+    "track_count_max": 21,
+    "frames_with_zero_3plus_tracks": 187
+  },
+  "outputs": {
+    "point_csv": "roi_surface_validation_tracks.csv",
+    "frame_summary_csv": "roi_surface_validation_frame_summary.csv"
+  },
+  "interpretation_warning": "Distances to the hand skeleton are distances to skeleton segments, not hand surfaces. Distances to the object are exact Euclidean distances to the posed triangle mesh, not signed distances and not proof of semantic membership, contact, or visibility. The ROI itself was generated from the annotations."
+}
