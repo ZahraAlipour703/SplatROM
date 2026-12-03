@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "scope": "ROI feature detectability and pairwise calibrated matching; not a 3D reconstruction accuracy test",
+  "adapter_frames": [
+    25,
+    222
+  ],
+  "parameters": {
+    "sift_features": 6000,
+    "ratio_test": 0.75,
+    "ransac_threshold_px": 1.5,
+    "calibrated_sampson_threshold_px": 2.0,
+    "hand_line_thickness_px": 48,
+    "hand_joint_radius_px": 24,
+    "object_mask_dilation_px": 12,
+    "roi_definitions": "Projected 3D hand skeleton tubes and posed object mesh silhouette; ROI masks are diagnostic only."
+  },
+  "frames": [
+    {
+      "adapter_frame_index": 25,
+      "source_frame_index": 157,
+      "sample_id": "ISH822/aria_inspecting_3ab0:000157",
+      "time_4c4d": 0.8417508417508418,
+      "per_camera": {
+        "rig0": {
+          "sift_keypoints_total": 1859,
+          "sift_keypoints_in_left_hand_roi": 32,
+          "sift_keypoints_in_right_hand_roi": 37,
+          "sift_keypoints_in_object_roi": 80,
+          "sift_keypoints_in_any_interaction_roi": 99,
+          "left_hand_roi_pixels": 10450,
+          "right_hand_roi_pixels": 12462,
+          "object_roi_pixels": 11299,
+          "object_triangles_projected": 8266
+        },
+        "rig1": {
+          "sift_keypoints_total": 1352,
+          "sift_keypoints_in_left_hand_roi": 18,
+          "sift_keypoints_in_right_hand_roi": 27,
+          "sift_keypoints_in_object_roi": 50,
+          "sift_keypoints_in_any_interaction_roi": 63,
+          "left_hand_roi_pixels": 11114,
+          "right_hand_roi_pixels": 9617,
+          "object_roi_pixels": 9764,
+          "object_triangles_projected": 8266
+        },
+        "rig2": {
+          "sift_keypoints_total": 1926,
+          "sift_keypoints_in_left_hand_roi": 36,
+          "sift_keypoints_in_right_hand_roi": 42,
+          "sift_keypoints_in_object_roi": 63,
+          "sift_keypoints_in_any_interaction_roi": 79,
+          "left_hand_roi_pixels": 8331,
+          "right_hand_roi_pixels": 7517,
+          "object_roi_pixels": 6365,
+          "object_triangles_projected": 8266
+        },
+        "rig3": {
+          "sift_keypoints_total": 1342,
+          "sift_keypoints_in_left_hand_roi": 13,
+          "sift_keypoints_in_right_hand_roi": 22,
+          "sift_keypoints_in_object_roi": 35,
+          "sift_keypoints_in_any_interaction_roi": 41,
+          "left_hand_roi_pixels": 7998,
+          "right_hand_roi_pixels": 7218,
+          "object_roi_pixels": 5553,
+          "object_triangles_projected": 8266
+        }
+      },
+      "pairwise_matches": [
+        {
+          "pair": "rig0-rig1",
+          "query_keypoints": 1859,
+          "train_keypoints": 1352,
+          "raw_ratio_matches": 71,
+          "ransac_inliers": 25,
+          "calibrated_matches": 19,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.5238398072128451
+        },
+        {
+          "pair": "rig0-rig2",
+          "query_keypoints": 1859,
+          "train_keypoints": 1926,
+          "raw_ratio_matches": 54,
+          "ransac_inliers": 18,
+          "calibrated_matches": 18,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.5588754536443031
+        },
+        {
+          "pair": "rig0-rig3",
+          "query_keypoints": 1859,
+          "train_keypoints": 1342,
+          "raw_ratio_matches": 39,
+          "ransac_inliers": 12,
+          "calibrated_matches": 3,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.6431941025196267
+        },
+        {
+          "pair": "rig1-rig2",
+          "query_keypoints": 1352,
+          "train_keypoints": 1926,
+          "raw_ratio_matches": 297,
+          "ransac_inliers": 225,
+          "calibrated_matches": 225,
+          "calibrated_matches_both_in_any_interaction_roi": 1,
+          "calibrated_matches_both_in_left_hand_roi": 1,
+          "calibrated_matches_both_in_right_hand_roi": 1,
+          "calibrated_matches_both_in_object_roi": 1,
+          "median_calibrated_sampson_px": 0.5713782484318721
+        },
+        {
+          "pair": "rig1-rig3",
+          "query_keypoints": 1352,
+          "train_keypoints": 1342,
+          "raw_ratio_matches": 113,
+          "ransac_inliers": 89,
+          "calibrated_matches": 83,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.5208345486072056
+        },
+        {
+          "pair": "rig2-rig3",
+          "query_keypoints": 1926,
+          "train_keypoints": 1342,
+          "raw_ratio_matches": 277,
+          "ransac_inliers": 216,
+          "calibrated_matches": 155,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 1.0244625683413178
+        }
+      ],
+      "preview_files": [
+        "roi_previews/roi_rig0_0025.png",
+        "roi_previews/roi_rig1_0025.png",
+        "roi_previews/roi_rig2_0025.png",
+        "roi_previews/roi_rig3_0025.png"
+      ]
+    },
+    {
+      "adapter_frame_index": 222,
+      "source_frame_index": 1339,
+      "sample_id": "ISH822/aria_inspecting_3ab0:001339",
+      "time_4c4d": 7.474747474747475,
+      "per_camera": {
+        "rig0": {
+          "sift_keypoints_total": 1850,
+          "sift_keypoints_in_left_hand_roi": 26,
+          "sift_keypoints_in_right_hand_roi": 46,
+          "sift_keypoints_in_object_roi": 43,
+          "sift_keypoints_in_any_interaction_roi": 65,
+          "left_hand_roi_pixels": 12983,
+          "right_hand_roi_pixels": 12838,
+          "object_roi_pixels": 8988,
+          "object_triangles_projected": 8266
+        },
+        "rig1": {
+          "sift_keypoints_total": 1277,
+          "sift_keypoints_in_left_hand_roi": 20,
+          "sift_keypoints_in_right_hand_roi": 48,
+          "sift_keypoints_in_object_roi": 45,
+          "sift_keypoints_in_any_interaction_roi": 81,
+          "left_hand_roi_pixels": 14989,
+          "right_hand_roi_pixels": 10390,
+          "object_roi_pixels": 12294,
+          "object_triangles_projected": 8266
+        },
+        "rig2": {
+          "sift_keypoints_total": 1935,
+          "sift_keypoints_in_left_hand_roi": 31,
+          "sift_keypoints_in_right_hand_roi": 67,
+          "sift_keypoints_in_object_roi": 69,
+          "sift_keypoints_in_any_interaction_roi": 107,
+          "left_hand_roi_pixels": 10306,
+          "right_hand_roi_pixels": 8582,
+          "object_roi_pixels": 8229,
+          "object_triangles_projected": 8266
+        },
+        "rig3": {
+          "sift_keypoints_total": 1345,
+          "sift_keypoints_in_left_hand_roi": 28,
+          "sift_keypoints_in_right_hand_roi": 25,
+          "sift_keypoints_in_object_roi": 39,
+          "sift_keypoints_in_any_interaction_roi": 57,
+          "left_hand_roi_pixels": 9251,
+          "right_hand_roi_pixels": 9839,
+          "object_roi_pixels": 8910,
+          "object_triangles_projected": 8266
+        }
+      },
+      "pairwise_matches": [
+        {
+          "pair": "rig0-rig1",
+          "query_keypoints": 1850,
+          "train_keypoints": 1277,
+          "raw_ratio_matches": 63,
+          "ransac_inliers": 21,
+          "calibrated_matches": 14,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.5571827152042919
+        },
+        {
+          "pair": "rig0-rig2",
+          "query_keypoints": 1850,
+          "train_keypoints": 1935,
+          "raw_ratio_matches": 59,
+          "ransac_inliers": 20,
+          "calibrated_matches": 17,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.46576011501197406
+        },
+        {
+          "pair": "rig0-rig3",
+          "query_keypoints": 1850,
+          "train_keypoints": 1345,
+          "raw_ratio_matches": 25,
+          "ransac_inliers": 11,
+          "calibrated_matches": 0,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": null
+        },
+        {
+          "pair": "rig1-rig2",
+          "query_keypoints": 1277,
+          "train_keypoints": 1935,
+          "raw_ratio_matches": 323,
+          "ransac_inliers": 271,
+          "calibrated_matches": 270,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.5738597228584796
+        },
+        {
+          "pair": "rig1-rig3",
+          "query_keypoints": 1277,
+          "train_keypoints": 1345,
+          "raw_ratio_matches": 125,
+          "ransac_inliers": 94,
+          "calibrated_matches": 89,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 0.4895110734371334
+        },
+        {
+          "pair": "rig2-rig3",
+          "query_keypoints": 1935,
+          "train_keypoints": 1345,
+          "raw_ratio_matches": 261,
+          "ransac_inliers": 200,
+          "calibrated_matches": 170,
+          "calibrated_matches_both_in_any_interaction_roi": 0,
+          "calibrated_matches_both_in_left_hand_roi": 0,
+          "calibrated_matches_both_in_right_hand_roi": 0,
+          "calibrated_matches_both_in_object_roi": 0,
+          "median_calibrated_sampson_px": 1.0130094922836
+        }
+      ],
+      "preview_files": [
+        "roi_previews/roi_rig0_0222.png",
+        "roi_previews/roi_rig1_0222.png",
+        "roi_previews/roi_rig2_0222.png",
+        "roi_previews/roi_rig3_0222.png"
+      ]
+    }
+  ]
+}
