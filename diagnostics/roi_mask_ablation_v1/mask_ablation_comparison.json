@@ -1,0 +1,482 @@
+{
+  "status": "PASS",
+  "scope": "Controlled ROI mask-width ablation. Each run rebuilds ROI-guided tracks from the same images, calibration, annotations, and feature/matching/triangulation settings. The ROI masks remain annotation-derived; semantic agreement is not independent ground truth.",
+  "scene": "ISH822/aria_inspecting_3ab0",
+  "frames_argument": "all",
+  "max_sift_features": 6000,
+  "fixed_parameters": {
+    "ratio_test": 0.75,
+    "calibrated_sampson_threshold_px": 2.0,
+    "max_reprojection_px": 4.0,
+    "median_reprojection_px": 2.0,
+    "minimum_parallax_deg": 1.0,
+    "matching": "strict mutual ratio matches after calibrated epipolar gating",
+    "triangulation": "multi-view DLT with positive depth in all observations"
+  },
+  "variants": [
+    {
+      "variant": "baseline_48_24_12",
+      "hand_line_thickness_px": 48,
+      "hand_joint_radius_px": 24,
+      "object_mask_dilation_px": 12,
+      "track_count": 2777,
+      "tracks_2view": 2617,
+      "tracks_3view": 154,
+      "tracks_4view": 6,
+      "tracks_3plus_count": 160,
+      "tracks_3plus_fraction": 0.05761613251710479,
+      "zero_track_frames": 0,
+      "roi_keypoints_total_all_cameras_all_frames": 83216,
+      "strict_single_class_consensus_count": 831,
+      "strict_single_class_consensus_fraction": 0.299243788260713,
+      "shared_region_nonexclusive_count": 1718,
+      "shared_region_nonexclusive_fraction": 0.6186532229024126,
+      "cross_region_conflict_count": 228,
+      "cross_region_conflict_fraction": 0.08210298883687432,
+      "strict_object_consensus_count": 395,
+      "strict_object_surface_distance_mm": {
+        "count": 395,
+        "median": 6.431030141233506,
+        "p90": 20.99930809539176,
+        "mean": 12.401091541892818,
+        "fraction_le_50mm": 0.9772151898734177
+      },
+      "all_track_surface_distance_mm": {
+        "count": 2777,
+        "median": 20.31325419001499,
+        "p90": 136.08457404340865,
+        "mean": 67.16240373114064,
+        "fraction_le_50mm": 0.6813107670147641
+      },
+      "per_track_median_reprojection_px": {
+        "count": 2777,
+        "median": 0.6047964490732124,
+        "p90": 1.2759428743624714,
+        "mean": 0.6626312521241949,
+        "fraction_le_50mm": 1.0
+      },
+      "per_track_max_reprojection_px": {
+        "count": 2777,
+        "median": 0.6613868600120805,
+        "p90": 1.3881118594164223,
+        "mean": 0.7256917225090047,
+        "fraction_le_50mm": 1.0
+      },
+      "camera_pair_compatibility_fraction": 0.9268057784911717,
+      "camera_pair_consistency": {
+        "rig0-rig1": {
+          "observation_pairs": 292,
+          "region_compatible_pairs": 274,
+          "cross_region_conflict_pairs": 18,
+          "compatibility_fraction": 0.9383561643835616,
+          "shared_region_memberships": {
+            "shared_left_hand": 57,
+            "shared_right_hand": 121,
+            "shared_object": 184
+          }
+        },
+        "rig0-rig2": {
+          "observation_pairs": 365,
+          "region_compatible_pairs": 312,
+          "cross_region_conflict_pairs": 53,
+          "compatibility_fraction": 0.8547945205479452,
+          "shared_region_memberships": {
+            "shared_object": 222,
+            "shared_left_hand": 79,
+            "shared_right_hand": 115
+          }
+        },
+        "rig0-rig3": {
+          "observation_pairs": 194,
+          "region_compatible_pairs": 158,
+          "cross_region_conflict_pairs": 36,
+          "compatibility_fraction": 0.8144329896907216,
+          "shared_region_memberships": {
+            "shared_left_hand": 44,
+            "shared_right_hand": 75,
+            "shared_object": 101
+          }
+        },
+        "rig1-rig2": {
+          "observation_pairs": 1013,
+          "region_compatible_pairs": 984,
+          "cross_region_conflict_pairs": 29,
+          "compatibility_fraction": 0.9713721618953604,
+          "shared_region_memberships": {
+            "shared_object": 806,
+            "shared_right_hand": 476,
+            "shared_left_hand": 108
+          }
+        },
+        "rig1-rig3": {
+          "observation_pairs": 463,
+          "region_compatible_pairs": 429,
+          "cross_region_conflict_pairs": 34,
+          "compatibility_fraction": 0.9265658747300216,
+          "shared_region_memberships": {
+            "shared_object": 288,
+            "shared_right_hand": 171,
+            "shared_left_hand": 161
+          }
+        },
+        "rig2-rig3": {
+          "observation_pairs": 788,
+          "region_compatible_pairs": 730,
+          "cross_region_conflict_pairs": 58,
+          "compatibility_fraction": 0.9263959390862944,
+          "shared_region_memberships": {
+            "shared_object": 395,
+            "shared_right_hand": 322,
+            "shared_left_hand": 294
+          }
+        }
+      },
+      "semantic_consensus_counts_by_view_support": {
+        "2": {
+          "track_count": 2617,
+          "classification_counts": {
+            "strict_single_class_consensus": 758,
+            "shared_region_nonexclusive": 1631,
+            "cross_region_conflict": 228
+          },
+          "strict_consensus_fraction": 0.2896446312571647,
+          "conflict_fraction": 0.08712265953381734
+        },
+        "3": {
+          "track_count": 154,
+          "classification_counts": {
+            "strict_single_class_consensus": 73,
+            "shared_region_nonexclusive": 81,
+            "cross_region_conflict": 0
+          },
+          "strict_consensus_fraction": 0.474025974025974,
+          "conflict_fraction": 0.0
+        },
+        "4": {
+          "track_count": 6,
+          "classification_counts": {
+            "strict_single_class_consensus": 0,
+            "shared_region_nonexclusive": 6,
+            "cross_region_conflict": 0
+          },
+          "strict_consensus_fraction": 0.0,
+          "conflict_fraction": 0.0
+        }
+      },
+      "builder_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\baseline_48_24_12\\cloud",
+      "consensus_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\baseline_48_24_12\\consensus"
+    },
+    {
+      "variant": "medium_32_16_8",
+      "hand_line_thickness_px": 32,
+      "hand_joint_radius_px": 16,
+      "object_mask_dilation_px": 8,
+      "track_count": 2540,
+      "tracks_2view": 2390,
+      "tracks_3view": 144,
+      "tracks_4view": 6,
+      "tracks_3plus_count": 150,
+      "tracks_3plus_fraction": 0.05905511811023622,
+      "zero_track_frames": 0,
+      "roi_keypoints_total_all_cameras_all_frames": 71203,
+      "strict_single_class_consensus_count": 1006,
+      "strict_single_class_consensus_fraction": 0.3960629921259842,
+      "shared_region_nonexclusive_count": 1329,
+      "shared_region_nonexclusive_fraction": 0.5232283464566929,
+      "cross_region_conflict_count": 205,
+      "cross_region_conflict_fraction": 0.08070866141732283,
+      "strict_object_consensus_count": 585,
+      "strict_object_surface_distance_mm": {
+        "count": 585,
+        "median": 6.485782893301167,
+        "p90": 19.9390129055376,
+        "mean": 10.4123771607275,
+        "fraction_le_50mm": 0.976068376068376
+      },
+      "all_track_surface_distance_mm": {
+        "count": 2540,
+        "median": 15.872509654557376,
+        "p90": 114.92386857386319,
+        "mean": 52.65153048133204,
+        "fraction_le_50mm": 0.7460629921259843
+      },
+      "per_track_median_reprojection_px": {
+        "count": 2540,
+        "median": 0.6033669884507513,
+        "p90": 1.2663890413634613,
+        "mean": 0.6594995599939026,
+        "fraction_le_50mm": 1.0
+      },
+      "per_track_max_reprojection_px": {
+        "count": 2540,
+        "median": 0.6579510034560986,
+        "p90": 1.3831291025600658,
+        "mean": 0.7231270712141091,
+        "fraction_le_50mm": 1.0
+      },
+      "camera_pair_compatibility_fraction": 0.9282715185444367,
+      "camera_pair_consistency": {
+        "rig0-rig1": {
+          "observation_pairs": 244,
+          "region_compatible_pairs": 223,
+          "cross_region_conflict_pairs": 21,
+          "compatibility_fraction": 0.9139344262295082,
+          "shared_region_memberships": {
+            "shared_right_hand": 71,
+            "shared_object": 163,
+            "shared_left_hand": 34
+          }
+        },
+        "rig0-rig2": {
+          "observation_pairs": 340,
+          "region_compatible_pairs": 291,
+          "cross_region_conflict_pairs": 49,
+          "compatibility_fraction": 0.8558823529411764,
+          "shared_region_memberships": {
+            "shared_right_hand": 72,
+            "shared_object": 226,
+            "shared_left_hand": 59
+          }
+        },
+        "rig0-rig3": {
+          "observation_pairs": 170,
+          "region_compatible_pairs": 136,
+          "cross_region_conflict_pairs": 34,
+          "compatibility_fraction": 0.8,
+          "shared_region_memberships": {
+            "shared_object": 85,
+            "shared_right_hand": 53,
+            "shared_left_hand": 39
+          }
+        },
+        "rig1-rig2": {
+          "observation_pairs": 957,
+          "region_compatible_pairs": 932,
+          "cross_region_conflict_pairs": 25,
+          "compatibility_fraction": 0.9738766980146291,
+          "shared_region_memberships": {
+            "shared_object": 761,
+            "shared_right_hand": 396,
+            "shared_left_hand": 86
+          }
+        },
+        "rig1-rig3": {
+          "observation_pairs": 428,
+          "region_compatible_pairs": 401,
+          "cross_region_conflict_pairs": 27,
+          "compatibility_fraction": 0.9369158878504673,
+          "shared_region_memberships": {
+            "shared_object": 252,
+            "shared_right_hand": 150,
+            "shared_left_hand": 143
+          }
+        },
+        "rig2-rig3": {
+          "observation_pairs": 719,
+          "region_compatible_pairs": 670,
+          "cross_region_conflict_pairs": 49,
+          "compatibility_fraction": 0.9318497913769124,
+          "shared_region_memberships": {
+            "shared_object": 343,
+            "shared_right_hand": 261,
+            "shared_left_hand": 260
+          }
+        }
+      },
+      "semantic_consensus_counts_by_view_support": {
+        "2": {
+          "track_count": 2390,
+          "classification_counts": {
+            "strict_single_class_consensus": 923,
+            "shared_region_nonexclusive": 1263,
+            "cross_region_conflict": 204
+          },
+          "strict_consensus_fraction": 0.3861924686192469,
+          "conflict_fraction": 0.08535564853556485
+        },
+        "3": {
+          "track_count": 144,
+          "classification_counts": {
+            "strict_single_class_consensus": 82,
+            "shared_region_nonexclusive": 61,
+            "cross_region_conflict": 1
+          },
+          "strict_consensus_fraction": 0.5694444444444444,
+          "conflict_fraction": 0.006944444444444444
+        },
+        "4": {
+          "track_count": 6,
+          "classification_counts": {
+            "strict_single_class_consensus": 1,
+            "shared_region_nonexclusive": 5,
+            "cross_region_conflict": 0
+          },
+          "strict_consensus_fraction": 0.16666666666666666,
+          "conflict_fraction": 0.0
+        }
+      },
+      "builder_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\medium_32_16_8\\cloud",
+      "consensus_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\medium_32_16_8\\consensus"
+    },
+    {
+      "variant": "tight_20_10_4",
+      "hand_line_thickness_px": 20,
+      "hand_joint_radius_px": 10,
+      "object_mask_dilation_px": 4,
+      "track_count": 2168,
+      "tracks_2view": 2059,
+      "tracks_3view": 104,
+      "tracks_4view": 5,
+      "tracks_3plus_count": 109,
+      "tracks_3plus_fraction": 0.050276752767527674,
+      "zero_track_frames": 2,
+      "roi_keypoints_total_all_cameras_all_frames": 59997,
+      "strict_single_class_consensus_count": 1131,
+      "strict_single_class_consensus_fraction": 0.5216789667896679,
+      "shared_region_nonexclusive_count": 863,
+      "shared_region_nonexclusive_fraction": 0.3980627306273063,
+      "cross_region_conflict_count": 174,
+      "cross_region_conflict_fraction": 0.08025830258302583,
+      "strict_object_consensus_count": 637,
+      "strict_object_surface_distance_mm": {
+        "count": 637,
+        "median": 5.6726053983737525,
+        "p90": 23.800442752852778,
+        "mean": 10.951737537606668,
+        "fraction_le_50mm": 0.9623233908948194
+      },
+      "all_track_surface_distance_mm": {
+        "count": 2168,
+        "median": 13.6234211338362,
+        "p90": 106.0589566653673,
+        "mean": 41.66761248501568,
+        "fraction_le_50mm": 0.7892066420664207
+      },
+      "per_track_median_reprojection_px": {
+        "count": 2168,
+        "median": 0.5681973697982123,
+        "p90": 1.251973114594487,
+        "mean": 0.6378324632936689,
+        "fraction_le_50mm": 1.0
+      },
+      "per_track_max_reprojection_px": {
+        "count": 2168,
+        "median": 0.6191127037530593,
+        "p90": 1.3604470065605212,
+        "mean": 0.6974033957411461,
+        "fraction_le_50mm": 1.0
+      },
+      "camera_pair_compatibility_fraction": 0.9271137026239067,
+      "camera_pair_consistency": {
+        "rig0-rig1": {
+          "observation_pairs": 201,
+          "region_compatible_pairs": 180,
+          "cross_region_conflict_pairs": 21,
+          "compatibility_fraction": 0.8955223880597015,
+          "shared_region_memberships": {
+            "shared_right_hand": 57,
+            "shared_object": 119,
+            "shared_left_hand": 24
+          }
+        },
+        "rig0-rig2": {
+          "observation_pairs": 295,
+          "region_compatible_pairs": 263,
+          "cross_region_conflict_pairs": 32,
+          "compatibility_fraction": 0.8915254237288136,
+          "shared_region_memberships": {
+            "shared_right_hand": 51,
+            "shared_object": 192,
+            "shared_left_hand": 45
+          }
+        },
+        "rig0-rig3": {
+          "observation_pairs": 144,
+          "region_compatible_pairs": 103,
+          "cross_region_conflict_pairs": 41,
+          "compatibility_fraction": 0.7152777777777778,
+          "shared_region_memberships": {
+            "shared_right_hand": 47,
+            "shared_object": 44,
+            "shared_left_hand": 28
+          }
+        },
+        "rig1-rig2": {
+          "observation_pairs": 815,
+          "region_compatible_pairs": 792,
+          "cross_region_conflict_pairs": 23,
+          "compatibility_fraction": 0.9717791411042945,
+          "shared_region_memberships": {
+            "shared_object": 619,
+            "shared_right_hand": 303,
+            "shared_left_hand": 63
+          }
+        },
+        "rig1-rig3": {
+          "observation_pairs": 337,
+          "region_compatible_pairs": 320,
+          "cross_region_conflict_pairs": 17,
+          "compatibility_fraction": 0.9495548961424333,
+          "shared_region_memberships": {
+            "shared_object": 132,
+            "shared_right_hand": 128,
+            "shared_left_hand": 133
+          }
+        },
+        "rig2-rig3": {
+          "observation_pairs": 609,
+          "region_compatible_pairs": 568,
+          "cross_region_conflict_pairs": 41,
+          "compatibility_fraction": 0.9326765188834154,
+          "shared_region_memberships": {
+            "shared_object": 218,
+            "shared_left_hand": 235,
+            "shared_right_hand": 224
+          }
+        }
+      },
+      "semantic_consensus_counts_by_view_support": {
+        "2": {
+          "track_count": 2059,
+          "classification_counts": {
+            "strict_single_class_consensus": 1058,
+            "shared_region_nonexclusive": 828,
+            "cross_region_conflict": 173
+          },
+          "strict_consensus_fraction": 0.5138416707139388,
+          "conflict_fraction": 0.0840213695968917
+        },
+        "3": {
+          "track_count": 104,
+          "classification_counts": {
+            "strict_single_class_consensus": 71,
+            "shared_region_nonexclusive": 32,
+            "cross_region_conflict": 1
+          },
+          "strict_consensus_fraction": 0.6826923076923077,
+          "conflict_fraction": 0.009615384615384616
+        },
+        "4": {
+          "track_count": 5,
+          "classification_counts": {
+            "strict_single_class_consensus": 2,
+            "shared_region_nonexclusive": 3,
+            "cross_region_conflict": 0
+          },
+          "strict_consensus_fraction": 0.4,
+          "conflict_fraction": 0.0
+        }
+      },
+      "builder_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\tight_20_10_4\\cloud",
+      "consensus_output": "D:\\zra\\PROJECTS\\Github\\SplatROM\\diagnostics\\roi_mask_ablation_v1\\tight_20_10_4\\consensus"
+    }
+  ],
+  "interpretation_warnings": [
+    "The 2D ROI masks are projected from existing hand skeleton and object mesh annotations.",
+    "Strict mask consensus means every observation falls in exactly one same projected ROI class; it does not prove physical identity of a matched feature.",
+    "Shared-region nonexclusive tracks are ambiguous because one or more keypoints fall in overlapping projected masks.",
+    "Cross-region conflict tracks have no shared projected ROI class across their observations.",
+    "Point-to-triangle distances are unsigned geometric distances to the posed object mesh, not contact labels or proof of visibility.",
+    "No Gaussian optimization, CUDA rasterization, or 4C4D training is performed."
+  ]
+}
