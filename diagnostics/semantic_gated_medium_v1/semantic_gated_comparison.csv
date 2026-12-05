@@ -1,0 +1,15 @@
+﻿method,measure,value,unit
+medium_roi_union_baseline,all_tracks,2540,tracks
+medium_roi_union_baseline,strict_single_class_tracks,1006,tracks
+medium_roi_union_baseline,ambiguous_tracks,1329,tracks
+medium_roi_union_baseline,cross_region_conflict_tracks,205,tracks
+medium_roi_union_baseline,strict_object_tracks,585,tracks
+medium_roi_union_baseline,tracks_3plus,150,tracks
+semantic_gated_medium,all_tracks,827,tracks
+semantic_gated_medium,strict_single_class_tracks_by_construction,827,tracks
+semantic_gated_medium,ambiguous_tracks_by_construction,0,tracks
+semantic_gated_medium,cross_region_conflict_tracks_by_construction,0,tracks
+semantic_gated_medium,left_hand_tracks,219,tracks
+semantic_gated_medium,right_hand_tracks,109,tracks
+semantic_gated_medium,object_tracks,499,tracks
+semantic_gated_medium,tracks_3plus,71,tracks
